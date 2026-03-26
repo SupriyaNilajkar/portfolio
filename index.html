@@ -8,20 +8,55 @@
             margin: 0;
             background: #f4f4f4;
         }
+
         header {
-            background: #4CAF50;
+            background: linear-gradient(to right, #4CAF50, #2E7D32);
             color: white;
             text-align: center;
-            padding: 20px;
+            padding: 30px;
         }
+
         section {
             padding: 20px;
             margin: 15px;
             background: white;
             border-radius: 10px;
+            transition: 0.3s;
         }
+
+        section:hover {
+            transform: scale(1.02);
+        }
+
         h2 {
             color: #333;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        a {
+            color: #4CAF50;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #333;
+            color: white;
         }
     </style>
 </head>
@@ -35,6 +70,7 @@
 <section>
     <h2>About Me</h2>
     <p>I am a Computer Science Engineering student skilled in Python and web development. I enjoy building projects and learning new technologies.</p>
+    <a href="#projects" class="btn">View Projects</a>
 </section>
 
 <section>
@@ -47,19 +83,37 @@
     </ul>
 </section>
 
-<section>
+<section id="projects">
     <h2>Projects</h2>
-    <ul>
-        <li>Sentiment Analysis Project</li>
-        <li>Student Record System</li>
-        <li>Emotion Detection System</li>
-    </ul>
+
+    <div>
+        <h3>Sentiment Analysis Project</h3>
+        <p>Built using Python and Machine Learning to analyze customer reviews.</p>
+    </div>
+
+    <div>
+        <h3>Student Record System</h3>
+        <p>A Python-based system to manage student data.</p>
+    </div>
+
+    <div>
+        <h3>Emotion Detection System</h3>
+        <p>A web application that detects emotions using AI models.</p>
+    </div>
 </section>
 
 <section>
     <h2>Contact</h2>
     <p>Email: supriyanilajkar67@gmail.com</p>
+    <p>
+        <a href="https://github.com/SupriyaNilajkar" target="_blank">GitHub</a> | 
+        <a href="https://www.linkedin.com/in/supriya-nilajkar-914603328" target="_blank">LinkedIn</a>
+    </p>
 </section>
+
+<footer>
+    © 2026 Supriya Nilajkar
+</footer>
 
 </body>
 </html>
